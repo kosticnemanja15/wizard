@@ -1,0 +1,51 @@
+.step-holder{
+  max-width: 600px;
+  margin:40px auto 40px;
+}
+.input-holder{
+  margin-bottom: 30px;
+  
+}
+.input-holder input,
+.input-holder select{
+  height: 40px;
+  padding: 0 10px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  border: 1px solid #c4c4c4;
+  width: 100%;
+  box-sizing: border-box;
+  color: #121212;
+}
+.input-holder textarea{
+  height: 200px;
+  padding:  10px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  border: 1px solid #c4c4c4;
+  width: 100%;
+  box-sizing: border-box;
+  color: #121212;
+}
+.btn-holder{
+  display: flex;
+  justify-content: end;
+  gap:20px
+}
+.btn-holder button{
+  background: #4CAF50;
+  padding: 10px 20px;
+  border: none;
+  font-size: 18px;
+  border-radius: 6px;
+  color: #f5f5f5;
+  cursor: pointer;
+}
+
+.result-holder{
+    max-width: 600px;
+  margin:40px auto 40px;
+   padding:20px;
+   border-radius: 8px;
+   box-shadow:10px 10px 5px 12px #f5f5f5;
+}
